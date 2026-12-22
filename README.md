@@ -1,4 +1,5 @@
 # 智维通（zhiweitong）
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 全新开发的数字员工平台代码仓：**仓库与 Python 包名统一为 `zhiweitong`**（智维通标准拼音）。
 
